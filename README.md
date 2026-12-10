@@ -1,9 +1,8 @@
-# Héric Silveira — Desenvolvedor Full Stack
+# Héric Silveira — Fundador da DevArte
 
-**Desenvolvedor Full Stack** · 6 anos criando aplicações web e mobile em produção — de SaaS próprio a projetos para clientes.
+**Fundador da [DevArte](https://www.devarte.com.br)**, estúdio de software que atende clientes de todo o Brasil, a distância: sites e landing pages, sistemas sob medida, apps Android/iOS, APIs e integrações. Desenvolvedor full stack há 6 anos, com aplicações web e mobile em produção — de SaaS próprio a projetos para clientes.
 
-🌐 [codeart.dev.br](https://www.codeart.dev.br) · 🗣️ Português (nativo) · Inglês (C2)
-💼 Aberto a oportunidades — remoto, CLT ou PJ
+🌐 [devarte.com.br](https://www.devarte.com.br) · 🗣️ Português (nativo) · Inglês (C2)
 
 #### 🚀 O que eu construí
 
@@ -19,13 +18,13 @@
 
 #### 🛠️ Stack
 
-**Backend:** Python (FastAPI, Django) · Node.js (Express, Fastify) · APIs REST  
-**Frontend:** React · Next.js  
+**Backend:** Go (Fiber) · Python (FastAPI, Django) · Node.js (Express, Fastify) · C# (.NET) · APIs REST  
+**Frontend:** React · Next.js · Astro  
 **Mobile:** Flutter  
-**Dados & Infra:** PostgreSQL · MySQL · SQL Server · Docker · Redis · Git · VPS Linux  
+**Dados & Infra:** PostgreSQL · MySQL · SQL Server · Docker · Redis · Git · VPS Linux · Cloudflare  
 
 ---
 
-> 💡 Boa parte do meu código está em produtos comerciais ou sob NDA, então nem tudo aparece público aqui. O [portfólio](https://www.codeart.dev.br) mostra o que entreguei.
+> 💡 Boa parte do meu código está em produtos comerciais ou sob NDA, então nem tudo aparece público aqui. O [site da DevArte](https://www.devarte.com.br) mostra o que entregamos.
 
-📫 **Contato:** Hericsilveira2010@outlook.com.br
+📫 **Contato:** [contato@devarte.com.br](mailto:contato@devarte.com.br)
