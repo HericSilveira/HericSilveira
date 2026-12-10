@@ -12,7 +12,6 @@
 **Para clientes** *(em produção)*
 - **Plataforma de gestão esportiva** — app de campeonatos de futebol, ~500 usuários, em evolução para uma rede social do esporte (aluguel de quadras, campeonatos de X1 e várzea, integração com federações).
 - **App de comandas integrado a ERP** — desenvolvido de ponta a ponta (sob NDA).
-- **Marketplace de serviços sob demanda** — contratação de profissionais com notificação e roteamento em tempo real.
 
 ---
 
